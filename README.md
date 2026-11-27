@@ -35,7 +35,7 @@ Point-of-sale and business-management system for retail shops that I founded and
 
 ## Languages
 
-Spanish (native) · English (advanced, C2 — EF SET 90/100)
+Spanish (native) · English (advanced, C1 — EF SET 67/100)
 
 ## Education
 
